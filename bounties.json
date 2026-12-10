@@ -862,5 +862,19 @@
     "condition": "",
     "region": "",
     "boosted": "false"
+  },
+  {
+    "id": "4f89611d-38f0-485f-8cba-0e66c8bac643",
+    "timestamp": "12/9/2026 17:38:41",
+    "region": "Hamilton, On",
+    "yearMakeModel": "2025 freightliner cascadia ",
+    "vin": "123456678901234567",
+    "partName": "Steering Gearbox",
+    "specs": "Detroit DD15",
+    "oem": "123456789",
+    "condition": "Remanufactured / Rebuilt (With Warranty)",
+    "budget": "1200",
+    "boosted": "false",
+    "unlockUrl": "https://checkout.stripe.com/g/pay/cs_live_agrUEx5wkGc11rVkKcMCUWbKuWW3t6IJ8wcQLaebCDMjtb1X32pmSvquii#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdicyc%2FNiknZHVsTmB8Jz8ndW5aaWxzYFo0Mk9JYDRQf3xfN2NqR0xfclRpf0xzd2NTaVI0YEZuTE9LY21TPFVjd2k3YWREVFVEfFVONkFQfGg8NkxcfW5pN3BgVk43VUFTNnNKa18zcDZcbzdod09QfTU1NHVQTD1KQ1wnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ3Zsa2JpYFpscWBoJ3gl"
   }
 ]
